@@ -6,8 +6,7 @@ export const SIGN_IN = 'auth/signIn/SIGN_IN';
 export const signIn = createSubmitAction(SIGN_IN);
 
 const initialState = from({
-  spinner: false,
-  _error: ''
+  spinner: false
 });
 
 export default createReducer({

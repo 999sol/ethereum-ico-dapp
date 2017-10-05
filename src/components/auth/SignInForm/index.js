@@ -7,6 +7,7 @@ import { namedRoutes } from '../../../routes';
 import { emailValidate, passwordValidate } from '../../../utils/validators';
 
 import RenderInput from '../../forms/RenderInput';
+import RenderPassword from '../../forms/RenderPassword';
 import Button from '../../common/Button';
 
 const SignInForm = (props) => {
@@ -15,7 +16,9 @@ const SignInForm = (props) => {
   return (
     <div>
       <div className={s.title}>Sign In</div>
+
       {error && <div className={s.error}>{error}</div>}
+
       <form onSubmit={handleSubmit}>
         <div className={s.field}>
           <Field
@@ -28,7 +31,7 @@ const SignInForm = (props) => {
 
         <div className={s.field}>
           <Field
-            component={RenderInput}
+            component={RenderPassword}
             name="password"
             type="password"
             placeholder="password"
@@ -53,7 +56,6 @@ const SignInForm = (props) => {
 
 const FormComponent = reduxForm({
   form: 'signIn',
-  // validate: signInValidator,
   initialValues: {
     email: '',
     password: ''
