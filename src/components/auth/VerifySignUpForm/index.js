@@ -29,7 +29,6 @@ const VerifySignUpForm = (props) => {
 
   return (
     <form onSubmit={handleSubmit}>
-
       {renderTip()}
 
       <Field
