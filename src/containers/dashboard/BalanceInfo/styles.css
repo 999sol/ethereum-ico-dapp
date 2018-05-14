@@ -1,18 +1,3 @@
-.balance {
-  width: 350px;
-  margin-bottom: 20px;
-}
-
-.button {
-  width: 120px;
-}
-
-.val {
-  font: normal 27px Roboto;
-}
-
-.label {
-  font: normal 14px Roboto;
-  color: #bfccd6;
-  margin: 7px 0 25px;
+.block {
+  margin: 15px 0;
 }
