@@ -1,12 +1,15 @@
 import React from 'react';
 import classnames from 'classnames/bind';
 
+import s from './styles.scss';
+
 const RenderInput = (props) => {
   const {
     label,
     input,
     meta,
     icon,
+    tip,
     ...restProps
   } = props;
 
@@ -44,6 +47,7 @@ const RenderInput = (props) => {
         : null}
       <div className="pt-form-content">
         <input className={inputClassName} {...input} {...restProps}/>
+        {tip ? <div className={s.tip}>{tip}</div> : null}
         {isInvalid() ? <div className="pt-form-helper-text">{error}</div> : null}
       </div>
     </div>
